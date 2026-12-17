@@ -20,9 +20,7 @@ module.exports = [
     brief: 'A property was being converted into a multi-occupancy dwelling and needed an electrical installation suited to the conversion.',
     scope: ['New circuits throughout the property', 'Fire alarm installation', 'Emergency lighting', 'Mains-interconnected smoke detection', 'Landlord electrical certification'],
     result: 'The electrical installation was completed with the detection, lighting and certification described in the project brief, supporting preparation for tenant occupation.',
-    role: 'Electrical installation package', image: '', gallery: [],
-    image: 'test', imageAlt: 'Electrician replacing pendant lights from a platform in student accommodation',
-    source: 'Saved website gallery description for IMG_4407.jpg.'
+    role: 'Electrical installation package', image: '', gallery: []
   },
   {
     slug: 'commercial-distribution-upgrade', title: 'Upgrading commercial distribution equipment', category: 'Commercial electrical',
