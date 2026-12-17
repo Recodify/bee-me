@@ -285,7 +285,7 @@ function contact(showSamples) {
   </div>
   <div class="contact-detail">
   <span>Based in Banwell</span>
-  <address>17 Wolvershill Park<br>Banwell, BS29 6DQ</address>
+  <address>Grange Farm<br>Puxton<br> BS24 6TP</address>
   </div>
   <div class="contact-note">
   <h3>Have drawings or a specification?</h3>
