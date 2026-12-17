@@ -21,6 +21,7 @@ module.exports = [
     scope: ['New circuits throughout the property', 'Fire alarm installation', 'Emergency lighting', 'Mains-interconnected smoke detection', 'Landlord electrical certification'],
     result: 'The electrical installation was completed with the detection, lighting and certification described in the project brief, supporting preparation for tenant occupation.',
     role: 'Electrical installation package', image: '', gallery: [],
+    image: 'engineer-solar', imageAlt: 'Electrician replacing pendant lights from a platform in student accommodation',
     source: 'Saved website gallery description for IMG_4407.jpg.'
   },
   {
